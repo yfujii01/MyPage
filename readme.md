@@ -22,7 +22,7 @@
 
 |年|月|日|名称|補足|
 |---|---|---|---|---|
-|2026|11|27|Claude Certified Associate - Foundations (Anthropic)|[リンク](https://www.credly.com/badges/dab326bc-e3e6-4687-b738-0eb4caf09cd5)|
+|2026|11|28|Claude Certified Associate - Foundations (Anthropic)|[リンク](https://www.credly.com/badges/dab326bc-e3e6-4687-b738-0eb4caf09cd5)|
 |2026|08|08|Salesforce 認定 Tableau Desktop 基礎|[リンク](https://trailblazer.me/id/yuyafujii01)|
 |2026|01|30|Salesforce 認定 Education Cloud コンサルタント|[リンク](https://trailblazer.me/id/yuyafujii01)|
 |2025|12|20|Salesforce 認定セールス基礎|[リンク](https://trailblazer.me/id/yuyafujii01)|
