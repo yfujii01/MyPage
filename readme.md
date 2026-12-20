@@ -9,6 +9,7 @@
 |Qiita|[リンク](https://qiita.com/yfujii01)|
 |Zenn|[リンク](https://zenn.dev/yfujii01)|
 |sansan|[リンク](https://ap.sansan.com/v/vc/urjsfgxwmfreto6d57mukq7qqe/)|
+|Credly|[リンク](https://www.credly.com/users/yuya-fujii.8f4124d4/badges/credly)|
 
 ## イベント
 
@@ -22,6 +23,7 @@
 
 |年|月|日|名称|補足|
 |---|---|---|---|---|
+|2026|12|18|Claude Certified Developer - Professional (Anthropic)|[リンク](https://www.credly.com/badges/3e0eb89d-cb59-4d3e-ad27-e88ef443a106)|
 |2026|11|28|Claude Certified Associate - Foundations (Anthropic)|[リンク](https://www.credly.com/badges/dab326bc-e3e6-4687-b738-0eb4caf09cd5)|
 |2026|11|07|JDLA Deep Learning for GENERAL 2026#6（G検定）|
 |2026|08|08|Salesforce 認定 Tableau Desktop 基礎|[リンク](https://trailblazer.me/id/yuyafujii01)|
