@@ -25,7 +25,7 @@
 |---|---|---|---|---|
 |2026|12|18|Claude Certified Developer - Professional (Anthropic)|[リンク](https://www.credly.com/badges/3e0eb89d-cb59-4d3e-ad27-e88ef443a106)|
 |2026|11|28|Claude Certified Associate - Foundations (Anthropic)|[リンク](https://www.credly.com/badges/dab326bc-e3e6-4687-b738-0eb4caf09cd5)|
-|2026|11|07|JDLA Deep Learning for GENERAL 2026#6（G検定）|
+|2026|11|07|JDLA Deep Learning for GENERAL 2026#6（G検定）|[リンク](https://walletapi.openbadge.net/api/public-credentials/share/34bfe22d-b220-8a60-95da-01a272b94cc3)|
 |2026|08|08|Salesforce 認定 Tableau Desktop 基礎|[リンク](https://trailblazer.me/id/yuyafujii01)|
 |2026|01|30|Salesforce 認定 Education Cloud コンサルタント|[リンク](https://trailblazer.me/id/yuyafujii01)|
 |2025|12|20|Salesforce 認定セールス基礎|[リンク](https://trailblazer.me/id/yuyafujii01)|
